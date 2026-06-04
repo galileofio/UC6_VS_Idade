@@ -40,7 +40,7 @@
             this.btnEspera = new System.Windows.Forms.Button();
             this.cbPosicao = new System.Windows.Forms.ComboBox();
             this.nudIdade = new System.Windows.Forms.NumericUpDown();
-            this.btnLimpar = new System.Windows.Forms.Button();
+            this.lblMensagem = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.nudIdade)).BeginInit();
             this.SuspendLayout();
@@ -100,9 +100,9 @@
             // 
             this.LstConvocar.Enabled = false;
             this.LstConvocar.FormattingEnabled = true;
-            this.LstConvocar.Location = new System.Drawing.Point(76, 314);
+            this.LstConvocar.Location = new System.Drawing.Point(57, 323);
             this.LstConvocar.Name = "LstConvocar";
-            this.LstConvocar.Size = new System.Drawing.Size(146, 95);
+            this.LstConvocar.Size = new System.Drawing.Size(162, 95);
             this.LstConvocar.TabIndex = 5;
             this.LstConvocar.TabStop = false;
             // 
@@ -110,9 +110,9 @@
             // 
             this.LstEspera.Enabled = false;
             this.LstEspera.FormattingEnabled = true;
-            this.LstEspera.Location = new System.Drawing.Point(276, 314);
+            this.LstEspera.Location = new System.Drawing.Point(257, 323);
             this.LstEspera.Name = "LstEspera";
-            this.LstEspera.Size = new System.Drawing.Size(146, 95);
+            this.LstEspera.Size = new System.Drawing.Size(162, 95);
             this.LstEspera.TabIndex = 6;
             this.LstEspera.TabStop = false;
             // 
@@ -124,9 +124,9 @@
             this.btnConvocar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnConvocar.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnConvocar.ForeColor = System.Drawing.Color.DarkSlateBlue;
-            this.btnConvocar.Location = new System.Drawing.Point(76, 271);
+            this.btnConvocar.Location = new System.Drawing.Point(57, 280);
             this.btnConvocar.Name = "btnConvocar";
-            this.btnConvocar.Size = new System.Drawing.Size(146, 35);
+            this.btnConvocar.Size = new System.Drawing.Size(162, 35);
             this.btnConvocar.TabIndex = 4;
             this.btnConvocar.Text = "&Convocar";
             this.btnConvocar.UseVisualStyleBackColor = false;
@@ -141,12 +141,13 @@
             this.btnEspera.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnEspera.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnEspera.ForeColor = System.Drawing.Color.DarkSlateBlue;
-            this.btnEspera.Location = new System.Drawing.Point(276, 271);
+            this.btnEspera.Location = new System.Drawing.Point(257, 280);
             this.btnEspera.Name = "btnEspera";
-            this.btnEspera.Size = new System.Drawing.Size(146, 35);
+            this.btnEspera.Size = new System.Drawing.Size(162, 35);
             this.btnEspera.TabIndex = 5;
             this.btnEspera.Text = "&Espera";
             this.btnEspera.UseVisualStyleBackColor = false;
+            this.btnEspera.Click += new System.EventHandler(this.btnEspera_Click);
             // 
             // cbPosicao
             // 
@@ -160,6 +161,11 @@
             // nudIdade
             // 
             this.nudIdade.Location = new System.Drawing.Point(123, 118);
+            this.nudIdade.Maximum = new decimal(new int[] {
+            45,
+            0,
+            0,
+            0});
             this.nudIdade.Minimum = new decimal(new int[] {
             16,
             0,
@@ -175,29 +181,23 @@
             0});
             this.nudIdade.ValueChanged += new System.EventHandler(this.nudIdade_ValueChanged);
             // 
-            // btnLimpar
+            // lblMensagem
             // 
-            this.btnLimpar.BackColor = System.Drawing.Color.LightSteelBlue;
-            this.btnLimpar.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnLimpar.FlatAppearance.BorderSize = 0;
-            this.btnLimpar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnLimpar.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnLimpar.ForeColor = System.Drawing.Color.DarkSlateBlue;
-            this.btnLimpar.Location = new System.Drawing.Point(76, 425);
-            this.btnLimpar.Name = "btnLimpar";
-            this.btnLimpar.Size = new System.Drawing.Size(344, 39);
-            this.btnLimpar.TabIndex = 7;
-            this.btnLimpar.Text = "&Limpar";
-            this.btnLimpar.UseVisualStyleBackColor = false;
-            this.btnLimpar.Click += new System.EventHandler(this.btnLimpar_Click);
+            this.lblMensagem.AutoSize = true;
+            this.lblMensagem.Font = new System.Drawing.Font("Century Gothic", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblMensagem.ForeColor = System.Drawing.Color.White;
+            this.lblMensagem.Location = new System.Drawing.Point(54, 244);
+            this.lblMensagem.Name = "lblMensagem";
+            this.lblMensagem.Size = new System.Drawing.Size(0, 16);
+            this.lblMensagem.TabIndex = 7;
             // 
             // Convocacao
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(34)))), ((int)(((byte)(36)))), ((int)(((byte)(48)))));
-            this.ClientSize = new System.Drawing.Size(496, 499);
-            this.Controls.Add(this.btnLimpar);
+            this.ClientSize = new System.Drawing.Size(496, 447);
+            this.Controls.Add(this.lblMensagem);
             this.Controls.Add(this.nudIdade);
             this.Controls.Add(this.cbPosicao);
             this.Controls.Add(this.btnEspera);
@@ -236,6 +236,6 @@
         private System.Windows.Forms.Button btnEspera;
         private System.Windows.Forms.ComboBox cbPosicao;
         private System.Windows.Forms.NumericUpDown nudIdade;
-        private System.Windows.Forms.Button btnLimpar;
+        private System.Windows.Forms.Label lblMensagem;
     }
 }

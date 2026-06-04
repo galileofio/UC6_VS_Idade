@@ -55,6 +55,17 @@ namespace idade
             }
         }
 
+        private void LimpaCampos()
+        {
+            txtNomeJogador.Clear();
+            //nudIdade.Text = string.Empty;
+            nudIdade.Value = 16;
+            //cbPosicao.SelectedIndex == -1;
+            cbPosicao.SelectedIndex = -1;
+            txtNomeJogador.Focus();
+        }
+
+
         private void txtNomeJogador_TextChanged(object sender, EventArgs e)
         {
             VerificaFormulario();
@@ -67,10 +78,7 @@ namespace idade
 
         private void btnLimpar_Click(object sender, EventArgs e)
         {
-            txtNomeJogador.Clear();
-            nudIdade.Value = 16;
-            cbPosicao.Text = "";
-            txtNomeJogador.Focus();            
+                        
         }
 
         private bool JogadorApto(int idade, string posicao)
@@ -90,15 +98,57 @@ namespace idade
         {
 
             // precisa declarar as variaveis: nome; idade e posicao
-
+            String nome = txtNomeJogador.Text;
+            int idade; 
             
-            //bool apto = JogadorApto(idade, posicao);
+            int.TryParse(nudIdade.Text, out idade);
+            string posicao = cbPosicao.Text;
+            
+            bool apto = JogadorApto(idade, posicao);
 
-            //if (apto) 
-            //{
+            if (apto == true)
+            {
+                LstConvocar.Items.Add($"{nome} - {idade} anos - {posicao}");
+                lblMensagem.Text = "O Jogador " + nome + " esta na Lista de Convocados!";
+                //MessageBox.Show("O Jogador "+ nome + " esta na Lista de Convocados!");
                 
-            //}
+            }
+            else
+            {
+                MessageBox.Show("Jogador não Convocado - Menor de Idade");
+                nudIdade.Text = string.Empty;
+                nudIdade.Focus();
+                return;
+            }
+                LimpaCampos();
+        }
 
+        private void btnEspera_Click(object sender, EventArgs e)
+        {
+            // precisa declarar as variaveis: nome; idade e posicao
+            String nome = txtNomeJogador.Text;
+            int idade;
+
+            int.TryParse(nudIdade.Text, out idade);
+            string posicao = cbPosicao.Text;
+
+            bool apto = JogadorApto(idade, posicao);
+
+            if (apto == true)
+            {
+                LstEspera.Items.Add($"{nome} - {idade} anos - {posicao}");
+                lblMensagem.Text = "O Jogador " + nome + " esta na Lista de Espera!";
+                //MessageBox.Show("O Jogador "+ nome + " esta na Lista de Convocados!");
+
+            }
+            else
+            {
+                MessageBox.Show("Jogador não Convocado - Menor de Idade");
+                nudIdade.Text = string.Empty;
+                nudIdade.Focus();
+                return;
+            }
+            LimpaCampos();
         }
     }
 }

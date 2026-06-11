@@ -59,16 +59,16 @@
             // 
             this.txtJogador.Location = new System.Drawing.Point(121, 36);
             this.txtJogador.Name = "txtJogador";
-            this.txtJogador.Size = new System.Drawing.Size(109, 20);
+            this.txtJogador.Size = new System.Drawing.Size(113, 20);
             this.txtJogador.TabIndex = 1;
             this.txtJogador.TextChanged += new System.EventHandler(this.txtJogador_TextChanged);
             // 
             // pictureBox1
             // 
             this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
-            this.pictureBox1.Location = new System.Drawing.Point(240, 12);
+            this.pictureBox1.Location = new System.Drawing.Point(261, 12);
             this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(181, 184);
+            this.pictureBox1.Size = new System.Drawing.Size(211, 195);
             this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox1.TabIndex = 2;
             this.pictureBox1.TabStop = false;
@@ -77,7 +77,7 @@
             // 
             this.txtGols.Location = new System.Drawing.Point(121, 174);
             this.txtGols.Name = "txtGols";
-            this.txtGols.Size = new System.Drawing.Size(109, 20);
+            this.txtGols.Size = new System.Drawing.Size(35, 20);
             this.txtGols.TabIndex = 4;
             this.txtGols.TextChanged += new System.EventHandler(this.txtGols_TextChanged);
             // 
@@ -96,7 +96,7 @@
             // 
             this.txtAssistencias.Location = new System.Drawing.Point(121, 131);
             this.txtAssistencias.Name = "txtAssistencias";
-            this.txtAssistencias.Size = new System.Drawing.Size(109, 20);
+            this.txtAssistencias.Size = new System.Drawing.Size(35, 20);
             this.txtAssistencias.TabIndex = 3;
             this.txtAssistencias.TextChanged += new System.EventHandler(this.txtAssistencias_TextChanged);
             // 
@@ -115,7 +115,7 @@
             // 
             this.txtJogos.Location = new System.Drawing.Point(121, 85);
             this.txtJogos.Name = "txtJogos";
-            this.txtJogos.Size = new System.Drawing.Size(109, 20);
+            this.txtJogos.Size = new System.Drawing.Size(35, 20);
             this.txtJogos.TabIndex = 2;
             this.txtJogos.TextChanged += new System.EventHandler(this.txtJogos_TextChanged);
             // 
@@ -133,10 +133,12 @@
             // lstConvocados
             // 
             this.lstConvocados.Enabled = false;
+            this.lstConvocados.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lstConvocados.FormattingEnabled = true;
-            this.lstConvocados.Location = new System.Drawing.Point(9, 323);
+            this.lstConvocados.ItemHeight = 15;
+            this.lstConvocados.Location = new System.Drawing.Point(9, 325);
             this.lstConvocados.Name = "lstConvocados";
-            this.lstConvocados.Size = new System.Drawing.Size(400, 82);
+            this.lstConvocados.Size = new System.Drawing.Size(463, 79);
             this.lstConvocados.TabIndex = 8;
             // 
             // btnDesempenho
@@ -147,7 +149,7 @@
             this.btnDesempenho.Font = new System.Drawing.Font("Century Gothic", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnDesempenho.ForeColor = System.Drawing.Color.Black;
             this.btnDesempenho.Image = ((System.Drawing.Image)(resources.GetObject("btnDesempenho.Image")));
-            this.btnDesempenho.Location = new System.Drawing.Point(89, 268);
+            this.btnDesempenho.Location = new System.Drawing.Point(121, 268);
             this.btnDesempenho.Name = "btnDesempenho";
             this.btnDesempenho.Size = new System.Drawing.Size(237, 47);
             this.btnDesempenho.TabIndex = 9;
@@ -158,9 +160,9 @@
             // lblExibir
             // 
             this.lblExibir.AutoSize = true;
-            this.lblExibir.Font = new System.Drawing.Font("Century Gothic", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblExibir.Font = new System.Drawing.Font("Century Gothic", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblExibir.ForeColor = System.Drawing.Color.White;
-            this.lblExibir.Location = new System.Drawing.Point(24, 226);
+            this.lblExibir.Location = new System.Drawing.Point(7, 226);
             this.lblExibir.Name = "lblExibir";
             this.lblExibir.Size = new System.Drawing.Size(0, 16);
             this.lblExibir.TabIndex = 10;
@@ -170,7 +172,7 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(34)))), ((int)(((byte)(36)))), ((int)(((byte)(48)))));
-            this.ClientSize = new System.Drawing.Size(424, 416);
+            this.ClientSize = new System.Drawing.Size(484, 416);
             this.Controls.Add(this.lblExibir);
             this.Controls.Add(this.btnDesempenho);
             this.Controls.Add(this.lstConvocados);

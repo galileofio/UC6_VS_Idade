@@ -25,7 +25,7 @@ namespace idade
 
         private double Media(int pontos, int jogos )
         {
-            return pontos / jogos;
+            return (double)pontos / jogos;
         }
 
         private string Classificacao(double media)
@@ -67,8 +67,7 @@ namespace idade
             txtAssistencias.Text = "";
             txtGols.Text = "";
             btnDesempenho.Enabled = false;
-            txtJogador.Focus();
-            
+            txtJogador.Focus();            
             return;
         }
 
@@ -118,24 +117,20 @@ namespace idade
         private void btnDesempenho_Click(object sender, EventArgs e)
         {
             string jogador = txtJogador.Text;
-            int jogos = int.Parse(txtJogos.Text);            
+            int jogos = int.Parse(txtJogos.Text);
             int assistencias = int.Parse(txtAssistencias.Text);
             int gols = int.Parse(txtGols.Text);
 
-            int pontos = Pontuacao(gols,assistencias);
+            int pontos = Pontuacao(gols, assistencias);
             double media = Media(pontos, jogos);
-            string classficacao = Classificacao(media);
-            string status = Status(media,gols);
+            string classificacao = Classificacao(media);
+            string status = Status(media, gols);
 
-            //lblExibir.Text = $"Nome: {jogador} | Média: {media:F2} | Classificação: {classificacao} | Status: {status}";
+            lblExibir.Text = $"Nome: {jogador} | Média: {media:F2} | Classificação: {classificacao} | Status: {status}";
 
-            //lstConvocados.Items.Add($"{jogador} -  Média: {media:F2} - Classificação: {Classificacao} - Status: {status}");
+            lstConvocados.Items.Add($"Nome: {jogador} |  Média: {media:F2} |  Classificação: {classificacao} |  Status: {status}");
 
-            //lstConvocados.Items.Add($"{jogador} - Jogos: {jogos} - Gols: {gols} - Assist: {assistencias} - Pontos: {pontos} - Média: {media:F2}");
-
-            //Limpar();
-
-            lblExibir.Text = "Pontos: " + pontos + " Media: " + media + " Status: " + status; // "Classificação: " + classficacao ;
-        }
+            Limpar();
+        }            
     }
 }

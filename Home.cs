@@ -79,5 +79,11 @@ namespace idade
             Convocacao tela = new Convocacao();
             tela.Show();
         }
+
+        private void análiseToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Desempenho tela = new Desempenho();
+            tela.Show();
+        }
     }
 }

@@ -89,7 +89,7 @@
             // pictureBox1
             // 
             this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
-            this.pictureBox1.Location = new System.Drawing.Point(322, 15);
+            this.pictureBox1.Location = new System.Drawing.Point(321, 24);
             this.pictureBox1.Name = "pictureBox1";
             this.pictureBox1.Size = new System.Drawing.Size(172, 186);
             this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
@@ -110,7 +110,7 @@
             // 
             this.LstEspera.Enabled = false;
             this.LstEspera.FormattingEnabled = true;
-            this.LstEspera.Location = new System.Drawing.Point(257, 323);
+            this.LstEspera.Location = new System.Drawing.Point(267, 323);
             this.LstEspera.Name = "LstEspera";
             this.LstEspera.Size = new System.Drawing.Size(162, 95);
             this.LstEspera.TabIndex = 6;
@@ -123,12 +123,15 @@
             this.btnConvocar.FlatAppearance.BorderSize = 0;
             this.btnConvocar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnConvocar.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnConvocar.ForeColor = System.Drawing.Color.DarkSlateBlue;
+            this.btnConvocar.ForeColor = System.Drawing.Color.Black;
+            this.btnConvocar.Image = ((System.Drawing.Image)(resources.GetObject("btnConvocar.Image")));
+            this.btnConvocar.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnConvocar.Location = new System.Drawing.Point(57, 280);
             this.btnConvocar.Name = "btnConvocar";
             this.btnConvocar.Size = new System.Drawing.Size(162, 35);
             this.btnConvocar.TabIndex = 4;
             this.btnConvocar.Text = "&Convocar";
+            this.btnConvocar.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnConvocar.UseVisualStyleBackColor = false;
             this.btnConvocar.Click += new System.EventHandler(this.btnConvocar_Click);
             // 
@@ -140,12 +143,15 @@
             this.btnEspera.FlatAppearance.MouseDownBackColor = System.Drawing.Color.CornflowerBlue;
             this.btnEspera.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnEspera.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnEspera.ForeColor = System.Drawing.Color.DarkSlateBlue;
-            this.btnEspera.Location = new System.Drawing.Point(257, 280);
+            this.btnEspera.ForeColor = System.Drawing.Color.Black;
+            this.btnEspera.Image = ((System.Drawing.Image)(resources.GetObject("btnEspera.Image")));
+            this.btnEspera.ImageAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.btnEspera.Location = new System.Drawing.Point(267, 280);
             this.btnEspera.Name = "btnEspera";
             this.btnEspera.Size = new System.Drawing.Size(162, 35);
             this.btnEspera.TabIndex = 5;
             this.btnEspera.Text = "&Espera";
+            this.btnEspera.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             this.btnEspera.UseVisualStyleBackColor = false;
             this.btnEspera.Click += new System.EventHandler(this.btnEspera_Click);
             // 
@@ -184,11 +190,11 @@
             // lblMensagem
             // 
             this.lblMensagem.AutoSize = true;
-            this.lblMensagem.Font = new System.Drawing.Font("Century Gothic", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblMensagem.Font = new System.Drawing.Font("Century Gothic", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblMensagem.ForeColor = System.Drawing.Color.White;
             this.lblMensagem.Location = new System.Drawing.Point(54, 244);
             this.lblMensagem.Name = "lblMensagem";
-            this.lblMensagem.Size = new System.Drawing.Size(0, 16);
+            this.lblMensagem.Size = new System.Drawing.Size(0, 18);
             this.lblMensagem.TabIndex = 7;
             // 
             // Convocacao
@@ -196,7 +202,7 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(34)))), ((int)(((byte)(36)))), ((int)(((byte)(48)))));
-            this.ClientSize = new System.Drawing.Size(496, 447);
+            this.ClientSize = new System.Drawing.Size(492, 447);
             this.Controls.Add(this.lblMensagem);
             this.Controls.Add(this.nudIdade);
             this.Controls.Add(this.cbPosicao);

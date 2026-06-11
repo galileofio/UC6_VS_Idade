@@ -42,6 +42,7 @@
             this.semImagemToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.modulo2ToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.convocaçãoToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.análiseToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.menuStrip1.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -73,35 +74,35 @@
             // idadeToolStripMenuItem
             // 
             this.idadeToolStripMenuItem.Name = "idadeToolStripMenuItem";
-            this.idadeToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.idadeToolStripMenuItem.Size = new System.Drawing.Size(133, 22);
             this.idadeToolStripMenuItem.Text = "&Idade";
             this.idadeToolStripMenuItem.Click += new System.EventHandler(this.idadeToolStripMenuItem_Click);
             // 
             // parImparToolStripMenuItem
             // 
             this.parImparToolStripMenuItem.Name = "parImparToolStripMenuItem";
-            this.parImparToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.parImparToolStripMenuItem.Size = new System.Drawing.Size(133, 22);
             this.parImparToolStripMenuItem.Text = "&Par / Impar";
             this.parImparToolStripMenuItem.Click += new System.EventHandler(this.parImparToolStripMenuItem_Click);
             // 
             // tabuadaToolStripMenuItem
             // 
             this.tabuadaToolStripMenuItem.Name = "tabuadaToolStripMenuItem";
-            this.tabuadaToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.tabuadaToolStripMenuItem.Size = new System.Drawing.Size(133, 22);
             this.tabuadaToolStripMenuItem.Text = "&Tabuada";
             this.tabuadaToolStripMenuItem.Click += new System.EventHandler(this.tabuadaToolStripMenuItem_Click);
             // 
             // cadastroToolStripMenuItem
             // 
             this.cadastroToolStripMenuItem.Name = "cadastroToolStripMenuItem";
-            this.cadastroToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.cadastroToolStripMenuItem.Size = new System.Drawing.Size(133, 22);
             this.cadastroToolStripMenuItem.Text = "&Cadastro";
             this.cadastroToolStripMenuItem.Click += new System.EventHandler(this.cadastroToolStripMenuItem_Click);
             // 
             // sairToolStripMenuItem
             // 
             this.sairToolStripMenuItem.Name = "sairToolStripMenuItem";
-            this.sairToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.sairToolStripMenuItem.Size = new System.Drawing.Size(133, 22);
             this.sairToolStripMenuItem.Text = "&Sair";
             this.sairToolStripMenuItem.Click += new System.EventHandler(this.sairToolStripMenuItem_Click);
             // 
@@ -118,28 +119,29 @@
             // sPToolStripMenuItem
             // 
             this.sPToolStripMenuItem.Name = "sPToolStripMenuItem";
-            this.sPToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.sPToolStripMenuItem.Size = new System.Drawing.Size(144, 22);
             this.sPToolStripMenuItem.Text = "&SP";
             this.sPToolStripMenuItem.Click += new System.EventHandler(this.sPToolStripMenuItem_Click);
             // 
             // rJToolStripMenuItem
             // 
             this.rJToolStripMenuItem.Name = "rJToolStripMenuItem";
-            this.rJToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.rJToolStripMenuItem.Size = new System.Drawing.Size(144, 22);
             this.rJToolStripMenuItem.Text = "&RJ";
             this.rJToolStripMenuItem.Click += new System.EventHandler(this.rJToolStripMenuItem_Click);
             // 
             // semImagemToolStripMenuItem
             // 
             this.semImagemToolStripMenuItem.Name = "semImagemToolStripMenuItem";
-            this.semImagemToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.semImagemToolStripMenuItem.Size = new System.Drawing.Size(144, 22);
             this.semImagemToolStripMenuItem.Text = "S&em Imagem";
             this.semImagemToolStripMenuItem.Click += new System.EventHandler(this.semImagemToolStripMenuItem_Click);
             // 
             // modulo2ToolStripMenuItem
             // 
             this.modulo2ToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.convocaçãoToolStripMenuItem});
+            this.convocaçãoToolStripMenuItem,
+            this.análiseToolStripMenuItem});
             this.modulo2ToolStripMenuItem.Name = "modulo2ToolStripMenuItem";
             this.modulo2ToolStripMenuItem.Size = new System.Drawing.Size(70, 20);
             this.modulo2ToolStripMenuItem.Text = "M&odulo 2";
@@ -147,9 +149,16 @@
             // convocaçãoToolStripMenuItem
             // 
             this.convocaçãoToolStripMenuItem.Name = "convocaçãoToolStripMenuItem";
-            this.convocaçãoToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.convocaçãoToolStripMenuItem.Size = new System.Drawing.Size(214, 22);
             this.convocaçãoToolStripMenuItem.Text = "Convocação";
             this.convocaçãoToolStripMenuItem.Click += new System.EventHandler(this.convocaçãoToolStripMenuItem_Click);
+            // 
+            // análiseToolStripMenuItem
+            // 
+            this.análiseToolStripMenuItem.Name = "análiseToolStripMenuItem";
+            this.análiseToolStripMenuItem.Size = new System.Drawing.Size(214, 22);
+            this.análiseToolStripMenuItem.Text = "&Avaliaçâo de Desempenho";
+            this.análiseToolStripMenuItem.Click += new System.EventHandler(this.análiseToolStripMenuItem_Click);
             // 
             // Home
             // 
@@ -189,5 +198,6 @@
         private System.Windows.Forms.ToolStripMenuItem cadastroToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem modulo2ToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem convocaçãoToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem análiseToolStripMenuItem;
     }
 }
